@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color:#815863;
+    color: rgb(203, 46, 46);
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    display: flex;
+    position: relative;
+}
+
+#part1{
+    height: 50%;
+    width: 10%;
+}
+#part2{
+    height: 95%;
+    width: 65%;
+    background-color: rgb(102, 116, 160);
+    background-image: url("https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+background-size: cover;
+background-position:left center;
+background-repeat: no-repeat;
+}
+#overlay{
+    height: 100%;
+    width:100%;
+    position: absolute;
+    top: 0;}
+   
+    
+#part3{
+    height: 50%;
+    width: 10%;
+}
+#text-div{
+    height: 500px;
+    position:absolute;
+    width: 500px;
+    left: 10%;
+    top: 1%;
+    transform: translate(25%,27%);
+    z-index: 10;
+    
+}
+#text-div h1{
+    font-size: 65px;
+    font-family: gilroy;
+font-weight:100px;
+letter-spacing: 3px;
+line-height: 55px;
+left: 10px;
+color:rgb(206, 121, 151);
+text-transform: uppercase;
+}
+#small-img-div{
+    height: 250px;
+    width: 250px;
+    background-image: url(https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 5%;
+    left: 63%;
+    transform: translate(0%,0%);
+}
+#overlay-in{
+    height: 100%;
+    width:100%;
+    background-color: #7846556c;
+    position: absolute;
+    top: 0;
+}
+#vertical-text{
+        position: absolute;
+        right: 1%;
+        top: 50%;
+
+    }
+    #vertical-text h1{
+        font-size: 45px;
+        font-weight: 1000px;
+        font-family: gilroy;
+        color: transparent;
+        letter-spacing: 6px;
+        transform: rotate(90deg);
+        -webkit-text-stroke-width: 2px;
+        -webkit-text-stroke-color: rgb(124, 110, 110);}
+#nav{
+    position: absolute;
+    align-items: center;
+    width: 350px;
+    justify-content: space-between;
+    top: 6%;
+    left: 6%;
+    display: flex
+}
+#nav img{
+    height: 50px;
+    left: 10%;
+}
+#nav h5{
+    font-size: 20px;
+    font-family: gilroy;
+    color: white;
+    top: 10px;
+}
+
+
